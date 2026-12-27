@@ -96,7 +96,7 @@
     <version.powermock>1.6.4</version.powermock>
     <version.reactor-netty>1.1.15</version.reactor-netty>
     <version.slf4j>2.0.17</version.slf4j>
-    <version.snakeyaml>1.33</version.snakeyaml>
+    <version.snakeyaml>2.0</version.snakeyaml>
     <version.spring-boot>2.7.18</version.spring-boot>
     <version.spring-cloud>3.1.8</version.spring-cloud>
     <version.spring-webflux>5.3.39</version.spring-webflux>
